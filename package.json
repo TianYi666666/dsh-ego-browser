@@ -1,6 +1,6 @@
 {
   "name": "dsh-ego-browser",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connect the DSH agent to the locally installed ego lite browser: run ego-browser scripts, open pages, and read page snapshots as model tools.",
   "type": "module",
   "main": "index.js",
@@ -45,7 +45,7 @@
     "node": ">=20"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
     "@deepseek-ai/schemastery": "^3.18.1"
   },
   "peerDependenciesMeta": {
